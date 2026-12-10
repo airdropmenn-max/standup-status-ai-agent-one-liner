@@ -10,8 +10,8 @@ Stdlib only. No network. Deterministic: the same line every run.
 import os
 
 ENTRY = (
-    "Shipped 47 bug fixes, working on fix 48, blocked by fix 47: "
-    "it fixed the blocker and broke the fix. Shipping the fix for the fix."
+    "Shipped 214 lines, deleted 900, working on the 900 I just deleted, "
+    "blocked by git asking if I'm sure. I am not sure."
 )
 
 
